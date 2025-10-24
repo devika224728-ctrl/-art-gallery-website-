@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abstract Expression - Art Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-palette me-2"></i>Art Gallery
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="art-display.html">Art Display</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Art Piece Details -->
+    <section class="art-detail-section py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="art-main-image">
+                        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
+                             class="img-fluid rounded shadow-lg" alt="Abstract Expression">
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="art-details">
+                        <h1 class="display-5 fw-bold text-dark mb-3 animate-fade-in">Abstract Expression</h1>
+                        <div class="artist-info mb-4">
+                            <h3 class="h5 text-muted mb-2">
+                                <i class="fas fa-user me-2"></i>Artist: Sarah Johnson
+                            </h3>
+                            <p class="text-muted mb-2">
+                                <i class="fas fa-calendar me-2"></i>Year of Creation: 2023
+                            </p>
+                            <p class="text-muted mb-2">
+                                <i class="fas fa-palette me-2"></i>Medium: Oil on Canvas
+                            </p>
+                            <p class="text-muted mb-2">
+                                <i class="fas fa-ruler me-2"></i>Dimensions: 36" x 48"
+                            </p>
+                        </div>
+                        
+                        <div class="art-description">
+                            <h4 class="h5 fw-bold mb-3">Description</h4>
+                            <p class="mb-4">This vibrant abstract expressionist piece explores the depths of human emotion through bold brushstrokes and a dynamic color palette. Sarah Johnson's masterful use of texture and movement creates a sense of energy that draws the viewer into the painting's emotional landscape. The work represents a breakthrough in contemporary abstract art, challenging traditional boundaries while maintaining a deep connection to the human experience.</p>
+                        </div>
+
+                        <div class="art-actions">
+                            <button class="btn btn-primary btn-lg me-3 animate-bounce">
+                                <i class="fas fa-heart me-2"></i>Add to Favorites
+                            </button>
+                            <button class="btn btn-outline-primary btn-lg animate-bounce">
+                                <i class="fas fa-share me-2"></i>Share
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Art Pieces -->
+    <section class="similar-art-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="display-6 fw-bold text-center mb-5">Similar Art Pieces</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm similar-art-card">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             class="card-img-top" alt="Color Symphony">
+                        <div class="card-body">
+                            <h5 class="card-title">Color Symphony</h5>
+                            <p class="card-text text-muted">By Maria Santos</p>
+                            <p class="card-text">A harmonious blend of colors creating visual music on canvas.</p>
+                            <a href="art2.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm similar-art-card">
+                        <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             class="card-img-top" alt="Emotional Waves">
+                        <div class="card-body">
+                            <h5 class="card-title">Emotional Waves</h5>
+                            <p class="card-text text-muted">By James Thompson</p>
+                            <p class="card-text">Abstract representation of human emotions through flowing forms.</p>
+                            <a href="art3.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 shadow-sm similar-art-card">
+                        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             class="card-img-top" alt="Modern Chaos">
+                        <div class="card-body">
+                            <h5 class="card-title">Modern Chaos</h5>
+                            <p class="card-text text-muted">By Anna Lee</p>
+                            <p class="card-text">Contemporary abstract work exploring chaos and order in modern life.</p>
+                            <a href="art4.html" class="btn btn-outline-primary btn-sm">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-palette me-2"></i>Art Gallery</h5>
+                    <p class="mb-0">Discover the world of art and creativity.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">&copy; 2024 Art Gallery. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

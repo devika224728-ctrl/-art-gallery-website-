@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Display - Art Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-palette me-2"></i>Art Gallery
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="art-display.html">Art Display</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Art Display Hero -->
+    <section class="art-display-hero py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <h1 class="display-4 fw-bold text-dark mb-4 animate-fade-in">Available Art Pieces</h1>
+                    <p class="lead text-muted mb-5 animate-slide-up">Browse our complete collection of available artworks</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Art Pieces List -->
+    <section class="art-display-section py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Art Piece 1 -->
+                <div class="col-lg-6">
+                    <div class="art-display-item">
+                        <div class="card h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         class="img-fluid rounded-start h-100 object-cover" alt="Abstract Expression">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Abstract Expression</h5>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-user me-1"></i>Artist: Sarah Johnson
+                                        </p>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-calendar me-1"></i>Year: 2023
+                                        </p>
+                                        <p class="card-text">A vibrant exploration of color and emotion through abstract forms that challenge traditional artistic boundaries.</p>
+                                        <a href="art1.html" class="btn btn-primary">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Art Piece 2 -->
+                <div class="col-lg-6">
+                    <div class="art-display-item">
+                        <div class="card h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         class="img-fluid rounded-start h-100 object-cover" alt="Digital Dreams">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Digital Dreams</h5>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-user me-1"></i>Artist: Michael Chen
+                                        </p>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-calendar me-1"></i>Year: 2024
+                                        </p>
+                                        <p class="card-text">A futuristic digital artwork blending technology and imagination in a mesmerizing display of digital artistry.</p>
+                                        <a href="art2.html" class="btn btn-primary">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Art Piece 3 -->
+                <div class="col-lg-6">
+                    <div class="art-display-item">
+                        <div class="card h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         class="img-fluid rounded-start h-100 object-cover" alt="Sculptural Harmony">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Sculptural Harmony</h5>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-user me-1"></i>Artist: Emma Rodriguez
+                                        </p>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-calendar me-1"></i>Year: 2022
+                                        </p>
+                                        <p class="card-text">An elegant bronze sculpture representing balance and grace through flowing forms and intricate details.</p>
+                                        <a href="art3.html" class="btn btn-primary">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Art Piece 4 -->
+                <div class="col-lg-6">
+                    <div class="art-display-item">
+                        <div class="card h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         class="img-fluid rounded-start h-100 object-cover" alt="Nature's Canvas">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Nature's Canvas</h5>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-user me-1"></i>Artist: David Wilson
+                                        </p>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-calendar me-1"></i>Year: 2021
+                                        </p>
+                                        <p class="card-text">A landscape painting capturing the beauty of natural scenery with masterful use of light and color.</p>
+                                        <a href="art4.html" class="btn btn-primary">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Art Piece 5 -->
+                <div class="col-lg-6">
+                    <div class="art-display-item">
+                        <div class="card h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         class="img-fluid rounded-start h-100 object-cover" alt="Urban Reflections">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Urban Reflections</h5>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-user me-1"></i>Artist: Lisa Park
+                                        </p>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-calendar me-1"></i>Year: 2023
+                                        </p>
+                                        <p class="card-text">A contemporary piece exploring city life and human connections through bold colors and dynamic composition.</p>
+                                        <a href="art5.html" class="btn btn-primary">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Art Piece 6 -->
+                <div class="col-lg-6">
+                    <div class="art-display-item">
+                        <div class="card h-100 shadow-sm">
+                            <div class="row g-0">
+                                <div class="col-md-4">
+                                    <img src="https://images.unsplash.com/photo-1571115764595-644a1f56a55c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                                         class="img-fluid rounded-start h-100 object-cover" alt="Classical Revival">
+                                </div>
+                                <div class="col-md-8">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Classical Revival</h5>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-user me-1"></i>Artist: Robert Martinez
+                                        </p>
+                                        <p class="card-text text-muted mb-2">
+                                            <i class="fas fa-calendar me-1"></i>Year: 2020
+                                        </p>
+                                        <p class="card-text">A modern interpretation of classical art techniques and themes, bridging past and present artistic traditions.</p>
+                                        <a href="gallery.html" class="btn btn-primary">
+                                            <i class="fas fa-eye me-1"></i>View Details
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h5><i class="fas fa-palette me-2"></i>Art Gallery</h5>
+                    <p class="mb-0">Discover the world of art and creativity.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">&copy; 2024 Art Gallery. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
